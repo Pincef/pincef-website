@@ -24,10 +24,10 @@ export default function Footer() {
             </Link>
 
             <div className="space-y-2 text-xs leading-relaxed text-gray-500 max-w-sm">
-              <p>© {`${new Date().getFullYear()}`} Pincef TalentBridge. Powered by AI Intelligence.</p>
+              <p>© {`${new Date().getFullYear()}`} Pincef TalentBridge. Powered by Intelligent Automation.</p>
               <p>
                 Precision in Recruitment. Building the future of talent
-                acquisition with ethical AI.
+                acquisition with ethical automation.
               </p>
             </div>
           </div>
@@ -48,7 +48,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/contact"
+                  href="/#contact"
                   className="text-xs sm:text-sm text-gray-500 transition hover:text-[#f2622a]"
                 >
                   Contact

@@ -48,7 +48,7 @@ export const CURRENCIES: Record<string, CurrencyConfig> = {
     name: 'Euro',
     flag: '🇪🇺',
     countryName: 'European Union',
-    countryCodes: ['DE', 'FR', 'ES', 'IT', 'NL', 'IE', 'BE', 'PT', 'AT', 'FI'],
+    countryCodes: ['DE', 'FR', 'ES', 'IT', 'NL', 'IE', 'BE', 'PT', 'AT', 'FI', 'GR', 'LU', 'SK', 'SI', 'EE', 'LV', 'LT', 'MT', 'CY', 'HR'],
     defaultRate: 0.89,
     decimals: 0,
   },

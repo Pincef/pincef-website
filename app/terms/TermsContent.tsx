@@ -2,8 +2,8 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
-import Header from '@/components/Header';
-import Footer from '@/components/Footer';
+import Header from '../../components/Header';
+import Footer from '../../components/Footer';
 
 const TERMS_SECTIONS = [
   { id: 'acceptance', label: '1. Acceptance of Terms' },
@@ -11,7 +11,7 @@ const TERMS_SECTIONS = [
   { id: 'services-license', label: '3. Platform Services & License' },
   { id: 'candidate-terms', label: '4. Candidate Obligations' },
   { id: 'recruiter-terms', label: '5. Employer & Recruiter Rules' },
-  { id: 'ai-disclaimers', label: '6. AI Advisory Disclaimers' },
+  { id: 'automation-disclaimers', label: '6. Automation Advisory Disclaimers' },
   { id: 'billing-plans', label: '7. Subscriptions & Payments' },
   { id: 'intellectual-property', label: '8. Intellectual Property' },
   { id: 'prohibited-conduct', label: '9. Prohibited Activities' },
@@ -94,7 +94,7 @@ export default function TermsContent() {
               </h1>
 
               <p className="mt-4 text-sm sm:text-base leading-relaxed text-gray-600">
-                These Terms of Service (&ldquo;Terms&rdquo;) form a binding legal contract between you and Pincef TalentBridge, establishing the terms and conditions under which you may use our platform, APIs, and AI hiring features.
+                These Terms of Service (&ldquo;Terms&rdquo;) form a binding legal contract between you and Pincef TalentBridge, establishing the terms and conditions under which you may use our platform, APIs, and automated hiring features.
               </p>
 
               {/* Metadata */}
@@ -428,9 +428,9 @@ export default function TermsContent() {
                   </div>
                 </section>
 
-                {/* 6. AI ADVISORY DISCLAIMERS */}
+                {/* 6. AUTOMATION ADVISORY DISCLAIMERS */}
                 <section
-                  id="ai-disclaimers"
+                  id="automation-disclaimers"
                   className="rounded-2xl border-2 border-orange-200/90 bg-white p-6 sm:p-8 shadow-xs scroll-mt-28"
                 >
                   <div className="flex items-center justify-between gap-4">
@@ -442,15 +442,15 @@ export default function TermsContent() {
                         className="text-xl sm:text-2xl font-bold text-gray-950"
                         style={{ fontFamily: 'var(--font-manrope)' }}
                       >
-                        AI Features, Matching & Advisory Disclaimers
+                        Automated Features, Matching & Advisory Disclaimers
                       </h2>
                     </div>
                     <button
                       type="button"
-                      onClick={() => handleCopyLink('ai-disclaimers')}
+                      onClick={() => handleCopyLink('automation-disclaimers')}
                       className="text-xs text-gray-400 hover:text-[#f2622a] transition"
                     >
-                      {copiedId === 'ai-disclaimers' ? 'Copied!' : (
+                      {copiedId === 'automation-disclaimers' ? 'Copied!' : (
                         <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                           <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
                           <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
@@ -461,7 +461,7 @@ export default function TermsContent() {
 
                   <div className="mt-4 space-y-4 text-xs sm:text-sm leading-relaxed text-gray-600">
                     <p>
-                      <strong>Decision-Support Only:</strong> Pincef TalentBridge provides artificial intelligence scores, candidate summaries, and similarity matching as informative, non-binding decision-support indicators.
+                      <strong>Decision-Support Only:</strong> Pincef TalentBridge provides automated scores, candidate summaries, and similarity matching as informative, non-binding decision-support indicators.
                     </p>
                     <div className="rounded-xl border border-orange-200 bg-orange-50/70 p-4 text-xs text-gray-800">
                       <strong>Explicit Notice:</strong> Pincef does not make final employment decisions, offer employment guarantees, or endorse any candidate or employer. Hiring teams retain sole responsibility for conducting background verifications, interviews, and final recruitment determinations.
@@ -537,7 +537,7 @@ export default function TermsContent() {
                   </div>
 
                   <p className="mt-4 text-xs sm:text-sm leading-relaxed text-gray-600">
-                    You retain full ownership of all resumes, job descriptions, and multimedia content uploaded to the platform. By uploading content, you grant Pincef a worldwide license to host, parse, and display such content solely to provide platform services. All underlying platform code, proprietary AI algorithms, designs, and brand marks remain the exclusive property of Pincef TalentBridge Ltd.
+                    You retain full ownership of all resumes, job descriptions, and multimedia content uploaded to the platform. By uploading content, you grant Pincef a worldwide license to host, parse, and display such content solely to provide platform services. All underlying platform code, proprietary matching algorithms, designs, and brand marks remain the exclusive property of Pincef TalentBridge Ltd.
                   </p>
                 </section>
 
@@ -576,7 +576,7 @@ export default function TermsContent() {
                     <p>Users may not:</p>
                     <ul className="space-y-1.5 list-disc pl-5">
                       <li>Use automated bots, web scrapers, or crawlers to extract candidate database records.</li>
-                      <li>Reverse-engineer, decompile, or extract proprietary neural network weights or algorithms.</li>
+                      <li>Reverse-engineer, decompile, or extract proprietary scoring models or algorithms.</li>
                       <li>Publish fraudulent, predatory, or misleading job requisitions.</li>
                       <li>Circumvent account rate limits, authentication safeguards, or access control headers.</li>
                     </ul>
