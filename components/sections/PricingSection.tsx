@@ -7,6 +7,7 @@ import {
   CurrencyConfig,
   formatCurrencyPrice,
 } from '../../lib/currency';
+import { ROLE_SELECTION_URL } from '../../lib/routes';
 
 export default function PricingSection() {
   const [selectedCurrency, setSelectedCurrency] = useState<CurrencyConfig>(CURRENCIES.USD);
@@ -22,7 +23,8 @@ export default function PricingSection() {
   const [detectedCountryName, setDetectedCountryName] = useState('Detecting...');
   const [billingCycle, setBillingCycle] = useState<'annual' | 'monthly'>('annual');
   const [dropdownOpen, setDropdownOpen] = useState(false);
-  const [activeFaq, setActiveFaq] = useState<number | null>(null);
+  const [activeFaq, setActiveFaq] = useState<number | null>(0);
+  const [showAllFaqs, setShowAllFaqs] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
 
   const applyTimezoneCurrency = () => {
@@ -175,11 +177,11 @@ export default function PricingSection() {
       highlighted: true,
       features: [
         'Unlimited active job postings',
-        'Advanced semantic matching (99.8%)',
-        'Predictive hiring velocity analytics',
+        'Advanced semantic matching',
+        'Candidate comparison and competency assessments',
         'Automated interview calendar scheduling',
-        'Bias detection & fairness auditing',
-        'Priority email & Slack support',
+        'Human-reviewed structured evaluation',
+        'Priority support',
       ],
       cta: 'Start 14-Day Free Trial',
       ctaLink: '#contact',
@@ -193,9 +195,9 @@ export default function PricingSection() {
       highlighted: false,
       features: [
         'Custom hiring pipeline workflows',
-        'Full ATS integration (Workday, Greenhouse, Ashby)',
+        'ATS integration options',
         'Granular team permissions & audit logs',
-        'SOC2 Type II compliance & custom SLA',
+        'Team access controls and tailored support',
         'Dedicated talent intelligence architect',
       ],
       cta: 'Contact Sales',
@@ -207,21 +209,21 @@ export default function PricingSection() {
     {
       question: 'Who is the platform for?',
       answer:
-        'PINCEF TALENTBRIDGE is built for recruiters, HR professionals, hiring managers, and candidates. It is most useful to businesses looking to automate people operations and streamline hiring workflows.',
+        'Pincef TalentBridge is built for recruiters, HR professionals, hiring managers, and candidates. It is most useful to businesses looking to automate people operations and streamline hiring workflows.',
     },
     {
-      question: 'How does the automation work?',
+      question: 'How does the platform work?',
       answer:
-        'The platform analyzes candidate information against job requirements to generate summaries, matches, rankings and competency insights.',
+        'The platform analyses candidate information against job requirements to generate summaries, matches, rankings and competency insights.',
     },
     {
       question: 'Is candidate info safe and compliant?',
       answer:
-        'We have strict data retention policy to ensure information is only stored when necessary and used for intended purposes strictly. Users can delete what data and it would automatically be erased on our end.',
+        'We follow a strict data-retention policy: information is stored only when necessary and used only for its intended purposes. Users can request deletion of their data, and we remove it in line with our Privacy Policy and applicable law.',
     },
     {
       question: 'How do recruiters find candidates?',
-      answer: 'The AI uses the job description to search.',
+      answer: 'The platform reads a job description and compares it with candidate profiles and uploaded CVs to help surface relevant candidates.',
     },
     {
       question: 'Is there any commitment or cancellation penalty?',
@@ -229,21 +231,17 @@ export default function PricingSection() {
         'No commitment required. You can upgrade, downgrade, or cancel your subscription at any time directly from your billing settings. If you cancel, your access continues until the end of your prepaid billing period.',
     },
     {
-      question: 'Does PINCEF TALENTBRIDGE integrate with existing systems?',
+      question: 'Does Pincef TalentBridge integrate with existing systems?',
       answer:
-        'Yes, it seamlessly integrates with business tools like slack, HR platforms, calendar etc to enhance business processes and streamline existing workflows.',
+        'Available integrations depend on the plan and current product configuration. Contact us to confirm whether a specific HR platform or calendar is supported.',
     },
     {
-      question: 'Does AI make the hiring decision?',
-      answer: 'No. AI provides insights to support human decision-making.',
-    },
-    {
-      question: 'Can I compare candidates and generate reports?',
-      answer: 'Yes.',
+      question: 'Does the platform make the hiring decision?',
+      answer: 'No. The platform provides insights to support human decision-making.',
     },
     {
       question: 'Can candidates apply for jobs?',
-      answer: 'Yes.',
+      answer: 'Yes. Candidates can apply to roles made available through the platform.',
     },
     {
       question: 'Can I compare candidates?',
@@ -272,10 +270,10 @@ export default function PricingSection() {
               className="mt-4 text-4xl font-extrabold tracking-tight text-gray-950 sm:text-5xl lg:text-6xl leading-[1.15]"
               style={{ fontFamily: 'var(--font-manrope)' }}
             >
-              Simple, Predictable <span className="text-[#f2622a]">Investment</span>.
+              Recruit Smarter <span className="text-[#f2622a]">Without</span> the Complexity.
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-gray-600">
-              Pick the plan that fits your hiring velocity. Converted automatically to your local currency with live exchange rates anchored to USD.
+              Flexible plans for recruiters, agencies, and enterprises. Prices are displayed in your selected local currency.
             </p>
 
             {/* LOCATION & CURRENCY CONTROLLER BAR */}
@@ -533,7 +531,7 @@ export default function PricingSection() {
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
             <div className="text-center">
               <span className="text-xs font-bold uppercase tracking-wider text-[#f2622a]">
-                Everything You Need to Know
+                Got Questions?
               </span>
               <h2
                 className="mt-3 text-3xl font-extrabold tracking-tight text-gray-950 sm:text-4xl"
@@ -542,12 +540,12 @@ export default function PricingSection() {
                 Frequently Asked Questions
               </h2>
               <p className="mt-3 text-sm text-gray-600">
-                Clear answers regarding currencies, billing, conversions, and payment methods.
+                Everything you need to know about Pincef TalentBridge pricing and platform capabilities.
               </p>
             </div>
 
             <div className="mt-10 space-y-4">
-              {faqs.map((faq, idx) => {
+              {faqs.slice(0, showAllFaqs ? faqs.length : 5).map((faq, idx) => {
                 const isOpen = activeFaq === idx;
                 return (
                   <div
@@ -557,6 +555,7 @@ export default function PricingSection() {
                     <button
                       type="button"
                       onClick={() => setActiveFaq(isOpen ? null : idx)}
+                      aria-expanded={isOpen}
                       className="w-full flex items-center justify-between p-5 text-left text-sm font-bold text-gray-900 hover:text-[#f2622a] transition"
                     >
                       <span>{faq.question}</span>
@@ -572,6 +571,15 @@ export default function PricingSection() {
                   </div>
                 );
               })}
+            </div>
+            <button type="button" onClick={() => setShowAllFaqs((shown) => !shown)} className="mt-5 text-sm font-semibold text-[#f2622a] hover:underline">
+              {showAllFaqs ? 'See less' : 'See more'}
+            </button>
+            <div className="mt-12 rounded-2xl border border-gray-200 bg-white p-8 text-center shadow-lg sm:p-12">
+              <span className="inline-flex rounded-full bg-orange-50 px-3 py-1 text-xs font-bold uppercase tracking-wide text-[#f2622a]">Get started in minutes</span>
+              <h3 className="mt-4 text-3xl font-bold text-gray-950" style={{ fontFamily: 'var(--font-manrope)' }}>Stop Searching Through CVs.<br /><span className="text-[#f2622a]">Start Finding Talent.</span></h3>
+              <p className="mx-auto mt-4 max-w-2xl text-base leading-7 text-gray-600">Whether you&apos;re building a team or looking for your next opportunity, make recruitment simpler with intelligent automation.</p>
+              <div className="mt-7 flex flex-wrap justify-center gap-3"><Link href={ROLE_SELECTION_URL} className="rounded-lg bg-[#fd7122] px-5 py-3 text-sm font-semibold text-white">Start Hiring</Link><Link href={ROLE_SELECTION_URL} className="rounded-lg border border-gray-300 px-5 py-3 text-sm font-semibold text-gray-900">Find Your Next Opportunity</Link></div>
             </div>
           </div>
         </section>
