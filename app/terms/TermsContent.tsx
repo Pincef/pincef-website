@@ -7,7 +7,7 @@ import Footer from '../../components/Footer';
 
 const EFFECTIVE_DATE = '10 December 2026';
 const LAST_UPDATED = '10 December 2026';
-const CONTACT_EMAIL = 'customerservice@pincef.com';
+const CONTACT_EMAIL = 'customerservice2@pinceftalentbridge.com';
 const CONTACT_PHONE = '+234 703 336 6787';
 const CONTACT_ADDRESS = 'Olodi Apapa, Lagos, Nigeria.';
 
