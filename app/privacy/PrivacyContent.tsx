@@ -9,13 +9,13 @@ import Footer from '../../components/Footer';
 /* -------------------------------------------------------------------------- */
 
 // TODO: confirm with client. The hero tags were too small to read in the screenshot.
-const EFFECTIVE_DATE = '2026';
-const LAST_UPDATED = '2026';
+const EFFECTIVE_DATE = '10 December 2026';
+const LAST_UPDATED = '10 December 2026';
 
-// TODO: confirm domain with client. The screenshot shows "pincefttalentbridge" (double "t").
-const CONTACT_EMAIL = 'customerservice@pincefttalentbridge.com';
-const CONTACT_PHONE = '07033366787';
-const CONTACT_ADDRESS = 'Oludi Apapa, Lagos, Nigeria.';
+// Confirm this contact address with the product owner before publication.
+const CONTACT_EMAIL = 'customerservice@pincef.com';
+const CONTACT_PHONE = '+2347033366787';
+const CONTACT_ADDRESS = 'Olodi Apapa, Lagos, Nigeria.';
 
 /* -------------------------------------------------------------------------- */
 /*  Content model                                                             */
@@ -52,7 +52,7 @@ const SECTIONS: Section[] = [
     blocks: [
       {
         type: 'p',
-        text: 'Pincef Talentbridge (“we”, “us”, “our”), an Intelligence-powered recruitment platform connecting recruiters, employers and candidates. We are committed to protecting your personal information and respecting your privacy.',
+        text: 'Pincef TalentBridge (“we”, “us”, “our”), an intelligent recruitment platform connecting recruiters, employers and candidates. We are committed to protecting your personal information and respecting your privacy.',
       },
       {
         type: 'p',
@@ -91,8 +91,8 @@ const SECTIONS: Section[] = [
             text: 'IP address, Device information, Browser type, Operating system, Login information, Usage/activity information, Cookies, and similar technologies.',
           },
           {
-            label: 'Operational data',
-            text: 'Data related to business decisions, integrated platforms (Google Drive, Slack, Calendar, etc.)',
+            label: 'Integration information',
+            text: 'Information shared with connected tools such as cloud drives, messaging tools and calendars.',
           },
           {
             label: 'Communication Information',
@@ -123,7 +123,7 @@ const SECTIONS: Section[] = [
           'Allow recruiters to create job postings.',
           'Allow candidates to apply for job postings.',
           'Process and store CVs.',
-          'AI processing: parse, match, summarise, and rank candidates.',
+          'Automated processing: parse, match, summarise, and rank candidate profiles.',
           'Perform competency assessments.',
           'Generate recruitment reports.',
           'Facilitate applications.',
@@ -146,13 +146,13 @@ const SECTIONS: Section[] = [
     ],
   },
   {
-    id: 'ai-processing',
+    id: 'automated-processing',
     num: '04',
-    title: 'Intelligence Processing',
-    badge: 'AI Platform Ecosystem',
+    title: 'Automated and Intelligent Processing',
+    badge: 'Intelligent Platform Ecosystem',
     blocks: [
-      { type: 'p', strong: true, text: 'Our Platform uses artificial intelligence to assist with recruitment activities.' },
-      { type: 'p', muted: true, text: 'AI may process candidate information to:' },
+      { type: 'p', strong: true, text: 'Our Platform uses automated analysis tools, including algorithms and machine-learning techniques (our “Intelligent Features”), to assist with recruitment activities.' },
+      { type: 'p', muted: true, text: 'Our Intelligent Features may process candidate information to:' },
       {
         type: 'grid',
         marker: 'dot',
@@ -171,12 +171,12 @@ const SECTIONS: Section[] = [
       },
       {
         type: 'governance',
-        title: 'Critical AI Governance Notice',
-        lead: 'Important: Intelligence-generated information may contain errors. Recruiters are responsible for reviewing AI-generated information and making their own hiring decisions.',
+        title: 'Critical Automated-Processing Notice',
+        lead: 'Automatically generated information may be incomplete, inaccurate, or reflect bias. Recruiters must review these outputs and make their own hiring decisions.',
         paragraphs: [
-          'Our Platform is intended to support human decision-making, not replace it.',
+          'Our Intelligent Features support human review and do not make final hiring decisions. Recruiters remain responsible for their decisions.',
           'We will not represent Intelligence-generated results as guaranteed facts or guaranteed employment outcomes.',
-          'Where applicable law provides rights concerning automated decision-making, we will provide the relevant rights and safeguards. The NDPC expressly recognises a right relating to automated decision-making.',
+          'Where applicable, we will explain the existence, significance, and likely consequences of profiling or automated decision-making. Under the Nigeria Data Protection Act 2023, you may have rights to object to or challenge certain solely automated decisions and to request human intervention, express your view, or contest a decision, subject to the law and its exceptions.',
         ],
       },
     ],
@@ -234,7 +234,7 @@ const SECTIONS: Section[] = [
           'They only use candidate information for legitimate recruitment purposes.',
           'They do not misuse candidate information.',
           'They do not discriminate unlawfully.',
-          'They do not make decisions solely on potentially inaccurate AI outputs.',
+          'They do not make decisions solely on potentially inaccurate automated outputs.',
           'They protect information accessed through the Platform.',
           'They comply with applicable employment and data-protection laws.',
         ],
@@ -256,7 +256,7 @@ const SECTIONS: Section[] = [
         items: [
           {
             title: 'Service Providers',
-            text: 'Trusted providers that help us operate the Platform, including providers for— Cloud hosting, File storage, AI processing, Email, Payments, Security, Analytics, and Technical support. These providers only process information as necessary to provide their services and subject to appropriate contractual and security controls.',
+            text: 'Trusted providers that help us operate the Platform, including providers for— Cloud hosting, File storage, Intelligent Features processing, Email, Payments, Security, Analytics, and Technical support. These providers only process information as necessary to provide their services and subject to appropriate contractual and security controls.',
           },
           // TODO: verify the next three cards. They were reconstructed from a low-resolution screenshot.
           {
@@ -358,6 +358,8 @@ const SECTIONS: Section[] = [
           'Request data portability.',
           'Withdraw consent where processing relies on consent.',
           'Raise concerns about automated decision-making.',
+          'Request human intervention or review where applicable.',
+          'Express your view and challenge a decision based solely on automated processing where the law provides these rights.',
           'Lodge a complaint with the appropriate data-protection authority.',
         ],
       },
@@ -386,7 +388,7 @@ const SECTIONS: Section[] = [
       },
       {
         type: 'callout',
-        text: 'Marketing communications will be sent in accordance with applicable law. You may unsubscribe from marketing communications where applicable.',
+        text: 'Marketing communications will be sent in accordance with applicable law. You may unsubscribe using the link in a marketing message or by contacting us using the details below.',
       },
     ],
   },
@@ -654,6 +656,7 @@ export default function PrivacyContent() {
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl">
               <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold">
+                <span className="text-gray-500">Home › Legal &amp; Privacy</span>
                 <span className="rounded-full border border-orange-200 bg-orange-50 px-3 py-1 uppercase tracking-wider text-[#f2622a]">
                   Legal document
                 </span>
@@ -663,6 +666,7 @@ export default function PrivacyContent() {
                 <span className="rounded-full border border-gray-200 bg-white px-3 py-1 text-gray-600">
                   Last updated: {LAST_UPDATED}
                 </span>
+                <button type="button" onClick={() => window.print()} className="rounded-full border border-gray-200 bg-white px-3 py-1 text-gray-700 hover:border-[#f2622a] hover:text-[#f2622a]">Print Policy</button>
               </div>
 
               <h1
@@ -673,7 +677,7 @@ export default function PrivacyContent() {
               </h1>
 
               <p className="mt-4 text-sm leading-relaxed text-gray-600 sm:text-base">
-                The high-performance AI recruitment ecosystem committed to data protection, transparency, and the rights of employers, recruiters, and candidates.
+                The intelligent recruitment platform committed to data protection, transparency, and the rights of employers, recruiters, and candidates.
               </p>
             </div>
           </div>
@@ -785,7 +789,7 @@ export default function PrivacyContent() {
                   <div className="mt-6 grid gap-3 sm:grid-cols-2">
                     <div className="rounded-xl border border-white/10 bg-white/5 p-4">
                       <p className="text-[10px] font-bold uppercase tracking-wider text-slate-400">Company</p>
-                      <p className="mt-1 text-sm font-bold">Pincef Talentbridge</p>
+                      <p className="mt-1 text-sm font-bold">Pincef TalentBridge</p>
                     </div>
                     <div className="rounded-xl border border-white/10 bg-white/5 p-4">
                       <p className="text-[10px] font-bold uppercase tracking-wider text-slate-400">Email</p>
@@ -796,7 +800,7 @@ export default function PrivacyContent() {
                     <div className="rounded-xl border border-white/10 bg-white/5 p-4">
                       <p className="text-[10px] font-bold uppercase tracking-wider text-slate-400">Phone</p>
                       <a href={`tel:${CONTACT_PHONE}`} className="mt-1 block text-sm font-bold transition hover:text-[#f2622a]">
-                        {CONTACT_PHONE}
+                        +234 703 336 6787
                       </a>
                     </div>
                     <div className="rounded-xl border border-white/10 bg-white/5 p-4">
