@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
+import { ROLE_SELECTION_URL } from '../lib/routes';
 
 // Each nav item points at a section id on the long landing page ("/").
 const NAV_ITEMS = [
@@ -79,13 +80,13 @@ export default function Header() {
 
         <div className="hidden items-center gap-3 md:flex">
           <Link
-            href="/#candidates"
+            href={ROLE_SELECTION_URL}
             className="rounded-lg border border-gray-200 bg-white px-4 py-2 text-sm font-medium text-gray-800 transition hover:bg-gray-50 hover:border-gray-300 shadow-xs"
           >
             Find Jobs
           </Link>
           <Link
-            href="/#recruiters"
+            href={ROLE_SELECTION_URL}
             className="rounded-lg bg-[#f2622a] px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-[#d94f1c] active:scale-[0.98]"
           >
             Start Hiring
@@ -133,14 +134,14 @@ export default function Header() {
           </nav>
           <div className="mt-5 flex flex-col gap-2.5 pt-4 border-t border-gray-100">
             <Link
-              href="/#candidates"
+              href={ROLE_SELECTION_URL}
               onClick={() => setMobileMenuOpen(false)}
               className="w-full text-center rounded-lg border border-gray-200 bg-white py-2.5 text-sm font-medium text-gray-800 shadow-xs hover:bg-gray-50"
             >
               Find Jobs
             </Link>
             <Link
-              href="/#recruiters"
+              href={ROLE_SELECTION_URL}
               onClick={() => setMobileMenuOpen(false)}
               className="w-full text-center rounded-lg bg-[#f2622a] py-2.5 text-sm font-medium text-white shadow-sm hover:bg-[#d94f1c]"
             >
