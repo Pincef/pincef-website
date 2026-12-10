@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import ImagePlaceholder from '../ImagePlaceholder';
+import { ROLE_SELECTION_URL } from '../../lib/routes';
 
 const ICON_BOX =
   'flex h-11 w-11 items-center justify-center rounded-xl bg-purple-50 text-purple-700 border border-purple-100';
@@ -30,7 +31,7 @@ export default function RecruitersSection() {
                 </p>
                 <div className="mt-8 flex flex-wrap items-center gap-4">
                   <Link
-                    href="#sourcing"
+                    href={ROLE_SELECTION_URL}
                     className="rounded-lg bg-[#f2622a] px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#d94f1c] active:scale-[0.98]"
                   >
                     Start Hiring Now
@@ -62,7 +63,7 @@ export default function RecruitersSection() {
                       </div>
                       <div className="text-left">
                         <p className="text-xs font-medium text-gray-500">Time to Hire</p>
-                        <p className="text-base sm:text-lg font-bold text-[#f2622a] leading-none mt-0.5">-40%</p>
+                        <p className="text-base sm:text-lg font-bold text-[#f2622a] leading-none mt-0.5">Example: −40%</p>
                       </div>
                     </div>
                   </ImagePlaceholder>
@@ -97,7 +98,7 @@ export default function RecruitersSection() {
                   </div>
                   <h4 className={H3} style={manrope}>Job description generation</h4>
                   <p className={P}>
-                    Generate polished job description tailored to your role, edit and publish in seconds. Change draft to generate.
+                    Generate a polished job description tailored to your role, then edit and publish in seconds.
                   </p>
                 </div>
                 <div className="mt-6 overflow-hidden rounded-xl border border-gray-200">
@@ -122,13 +123,13 @@ export default function RecruitersSection() {
                     </svg>
                   </div>
                   <h4 className={H3} style={manrope}>Hiring pipeline</h4>
-                  <p className={P}>Choose a hiring flow that works for your organization, define every stage.</p>
+                  <p className={P}>Choose a hiring flow that works for your organisation and define every stage.</p>
                 </div>
                 <div className="mt-6 space-y-3.5 rounded-xl bg-gray-50/80 p-5 border border-gray-100">
                   {[
-                    ['1', 'bg-orange-100 text-[#f2622a]', 'Standard:', 'Skip interviews hire from top 5 ranked.'],
-                    ['2', 'bg-purple-100 text-purple-700', 'Premium:', 'Send assessments to top 10 and interview scores above 90%.'],
-                    ['3', 'bg-blue-100 text-blue-700', 'Custom:', 'Customize your hiring process, 2-3 assessments, interviews, it’s up to you.'],
+                    ['1', 'bg-orange-100 text-[#f2622a]', 'Standard:', 'Skip interviews and hire from the top five ranked candidates.'],
+                    ['2', 'bg-purple-100 text-purple-700', 'Premium:', 'Send assessments to the top ten, then interview candidates who score above 90%.'],
+                    ['3', 'bg-blue-100 text-blue-700', 'Custom:', 'Build your own process with two or three assessments and interviews.'],
                   ].map(([n, cls, label, text]) => (
                     <div key={n} className="flex items-start gap-3">
                       <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[11px] font-bold ${cls}`}>
@@ -153,9 +154,9 @@ export default function RecruitersSection() {
                       <line x1="3" y1="10" x2="21" y2="10" />
                     </svg>
                   </div>
-                  <h4 className={H3} style={manrope}>Interviews Scheduling</h4>
+                  <h4 className={H3} style={manrope}>Interview Scheduling</h4>
                   <p className={P}>
-                    Automatically coordinate and book interviews between candidates and recruiters. Send interview invite via mail to the candidates, add to calendars.
+                    Automatically coordinate and book interviews between candidates and recruiters, send invitations by email, and add events to calendars.
                   </p>
                 </div>
                 <div className="mt-6 flex items-center gap-2 rounded-lg bg-emerald-50 px-3.5 py-2.5 text-xs text-emerald-800 border border-emerald-100">
@@ -177,7 +178,7 @@ export default function RecruitersSection() {
                       <path d="M16 3.13a4 4 0 0 1 0 7.75" />
                     </svg>
                   </div>
-                  <h4 className={H3} style={manrope}>Seamless team collaboration.</h4>
+                  <h4 className={H3} style={manrope}>Seamless team collaboration</h4>
                   <p className={P}>
                     Share candidate profiles, leave synchronized notes, and manage interview stages with granular access controls designed for enterprise HR teams.
                   </p>
@@ -186,7 +187,7 @@ export default function RecruitersSection() {
                   <svg className="h-4 w-4 shrink-0 text-purple-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                   </svg>
-                  <span>Role-based permissions &amp; SOC2 Type II compliance ready</span>
+                  <span>Role-based permissions for hiring teams</span>
                 </div>
               </div>
             </div>
