@@ -1,7 +1,7 @@
 import React from 'react';
 
 // TODO: confirm the client's real contact address
-const CONTACT_EMAIL = 'customerservice@pincef.com';
+const CONTACT_EMAIL = 'customerservice2@pinceftalentbridge.com';
 
 export default function ContactSection() {
   return (
