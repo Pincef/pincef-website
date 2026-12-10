@@ -9,7 +9,7 @@ import PricingSection from '../components/sections/PricingSection';
 import ContactSection from '../components/sections/ContactSection';
 
 export const metadata: Metadata = {
-  title: 'Pincef TalentBridge — Precision in Recruitment',
+  title: 'Pincef TalentBridge — Intelligent Recruitment',
   description:
     'Intelligent automation for hiring teams and candidates. Transparent pricing shown in your local currency.',
 };
