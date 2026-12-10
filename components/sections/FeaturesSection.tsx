@@ -15,17 +15,17 @@ export default function FeaturesSection() {
               The <span className="text-[#f2622a]">Intelligence</span> Behind Every Match.
             </h2>
             <p className="mx-auto mt-6 max-w-2xl text-sm sm:text-base leading-relaxed text-gray-600">
-              Advanced automation designed to remove friction and bias from your hiring process.
+              Advanced algorithms designed to reduce friction and help limit bias in your hiring process.
             </p>
 
             <div className="relative mx-auto mt-12 max-w-4xl sm:mt-16">
               <div className="relative rounded-2xl p-1 bg-gradient-to-b from-gray-200 to-gray-300/40 shadow-xl">
                 <ImagePlaceholder
-                  label="Neural Recruitment Matching Glass Display"
-                  description="Transparent interface showing semantic candidate node mappings and deep skill correlations"
+                  label="Recruitment engine matching diagram"
+                  description="Illustration of candidate profiles connected to example role matches"
                   aspectRatio="aspect-[4/3] sm:aspect-[16/9]"
                   className="rounded-xl shadow-inner"
-                  imageUrl="/featureImage.png"
+                  imageUrl="/recruitment-engine.svg"
                 />
               </div>
             </div>
@@ -94,11 +94,11 @@ export default function FeaturesSection() {
 
 const ROADMAP = [
   {
-    title: 'Automated Interview Questions',
+    title: 'Smart Interview Questions',
     body: 'Generate role-specific interview questions based on job requirements and candidate profiles.',
     badge: 'In Development',
     badgeClass: 'bg-emerald-50 border-emerald-200 text-emerald-700',
-    footer: 'Estimated Q2 Rollout',
+    footer: 'Planned',
     icon: (
       <>
         <circle cx="12" cy="12" r="10" />
@@ -116,9 +116,9 @@ const ROADMAP = [
   {
     title: 'Bias Detection',
     body: 'Identify potential bias in recruitment evaluations and encourage fairer decision-making.',
-    badge: 'Q3 Roadmap',
+    badge: 'Planned',
     badgeClass: 'bg-blue-50 border-blue-200 text-blue-700',
-    footer: 'Ethical Automation Standard',
+    footer: 'Responsible Intelligence Standard',
     icon: (
       <>
         <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" />
@@ -155,7 +155,7 @@ const ROADMAP = [
     body: 'Connect recruitment workflows with other HR and business systems (ATS, HRIS, Slack, calendars).',
     badge: 'Beta Soon',
     badgeClass: 'bg-amber-50 border-amber-200 text-amber-700',
-    footer: 'Workday, Greenhouse, Ashby',
+    footer: 'ATS, HRIS and calendar tools',
     icon: (
       <>
         <circle cx="18" cy="5" r="3" />
