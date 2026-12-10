@@ -1,13 +1,14 @@
 import React from 'react';
 import Link from 'next/link';
 import ImagePlaceholder from '../ImagePlaceholder';
+import { ROLE_SELECTION_URL } from '../../lib/routes';
 
 const manrope = { fontFamily: 'var(--font-manrope)' };
 
 const BENEFITS = [
   {
     title: '1. Save Time',
-    body: 'Reduce hours of manual CV screening with instant automated summaries and structured competency parsing.',
+    body: 'Build a reusable profile and keep track of applications and updates in one place.',
     tone: 'bg-orange-50 text-[#f2622a] border-orange-200',
     icon: (
       <>
@@ -18,7 +19,7 @@ const BENEFITS = [
   },
   {
     title: '2. Find Better Matches',
-    body: 'Identify candidates whose verified skills, potential, and experience align seamlessly with actual role requirements.',
+    body: 'Explore opportunities that relate to your skills, experience, and role preferences.',
     tone: 'bg-purple-50 text-purple-600 border-purple-200',
     icon: (
       <>
@@ -30,7 +31,7 @@ const BENEFITS = [
   },
   {
     title: '3. Evaluate Consistently',
-    body: 'Use structured, objective criteria and automated scoring benchmarks to assess every candidate fairly and equitably.',
+    body: 'Structured role criteria can help hiring teams review applications consistently. Recruiters remain responsible for their decisions.',
     tone: 'bg-amber-50 text-amber-600 border-amber-200',
     icon: (
       <>
@@ -44,7 +45,7 @@ const BENEFITS = [
   },
   {
     title: '4. See the Bigger Picture',
-    body: 'Move beyond a flat CV and understand hidden candidate strengths, potential gaps, contextual competencies, and growth trajectories.',
+    body: 'Present your skills, experience, and career goals in a profile that goes beyond a traditional CV.',
     tone: 'bg-indigo-50 text-indigo-600 border-indigo-200',
     icon: (
       <>
@@ -63,7 +64,7 @@ const BENEFITS = [
   },
   {
     title: '6. Make Informed Decisions',
-    body: 'Harness synthesized, automatically generated insights to support—not replace—human intuition, empathy, and professional judgment.',
+    body: 'Harness synthesised, automated insights to support — not replace — human intuition, empathy, and professional judgement.',
     tone: 'bg-purple-50 text-purple-600 border-purple-200',
     icon: (
       <>
@@ -90,20 +91,20 @@ export default function CandidatesSection() {
                 >
                   Your <span className="text-[#f2622a]">Career,</span>
                   <br />
-                  <span className="text-[#f2622a]">Amplified</span> by Automation.
+                  Amplified by <span className="text-[#f2622a]">Intelligence.</span>
                 </h2>
                 <p className="mt-6 text-sm sm:text-base leading-relaxed text-gray-600 max-w-lg">
-                  Find opportunities that match your skills. Get noticed by the right employers through intelligently enhanced profiles.
+                  Find opportunities that match your skills. Get noticed by the right employers through intelligence-enhanced profiles.
                 </p>
                 <div className="mt-8 flex flex-wrap items-center gap-4">
                   <Link
-                    href="#why-us"
+                    href={ROLE_SELECTION_URL}
                     className="rounded-lg bg-[#f2622a] px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#d94f1c] active:scale-[0.98]"
                   >
                     Build Your Profile
                   </Link>
                   <Link
-                    href="#contact"
+                    href={ROLE_SELECTION_URL}
                     className="rounded-lg border border-gray-200 bg-white px-6 py-3 text-sm font-semibold text-gray-800 shadow-xs transition hover:bg-gray-50 hover:border-gray-300 active:scale-[0.98]"
                   >
                     Explore Roles
@@ -118,10 +119,25 @@ export default function CandidatesSection() {
                     description="Hands on keyboard with futuristic holographic skill scores"
                     aspectRatio="aspect-[4/3]"
                     className="rounded-xl shadow-inner min-h-[280px] sm:min-h-[360px]"
-                    imageUrl="/candidate.svg"
+                    imageUrl="/recruiters2.png"
                   />
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* CANDIDATE JOURNEY */}
+        <section className="border-t border-gray-100 bg-[#f8f9fd] py-16 sm:py-24">
+          <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+            <h3 className="text-3xl font-extrabold tracking-tight text-gray-950 sm:text-4xl" style={manrope}>The Candidate Journey</h3>
+            <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-gray-600 sm:text-base">A seamless path from profile creation to your next big role, powered by intelligent matching.</p>
+            <div className="mt-12 grid gap-8 text-left md:grid-cols-3">
+              {[
+                ['1. Dynamic Profile', 'Create a dynamic profile that highlights your true potential. Our intelligence engine analyses your experience to showcase the skills employers are actively seeking.'],
+                ['2. Intelligent Matching', 'Get matched with roles where you actually fit. We look beyond keywords to understand culture, aspirations, and real-world capabilities.'],
+                ['3. Transparent Tracking', 'Track your applications with transparent status indicators. No more black holes — know exactly where you stand in the hiring process.'],
+              ].map(([title, body]) => <article key={title} className="rounded-xl border border-gray-200 bg-white p-6"><h4 className="text-xl font-bold text-gray-900" style={manrope}>{title}</h4><p className="mt-3 text-sm leading-6 text-gray-600">{body}</p></article>)}
             </div>
           </div>
         </section>
@@ -134,7 +150,7 @@ export default function CandidatesSection() {
               Recruitment Built Around Better Decisions.
             </h3>
             <p className="mx-auto mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-gray-600">
-              Equip candidates and hiring teams with deep, automated intelligence designed to clarify, streamline, and elevate every career step.
+              Explore how structured profiles and intelligent matching can help candidates and hiring teams make clearer decisions.
             </p>
 
             <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 text-left">
@@ -164,16 +180,16 @@ export default function CandidatesSection() {
                 <div className="lg:col-span-7">
                   <div className="inline-flex items-center gap-2 rounded-full border border-orange-500/30 bg-[#f2622a]/15 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#f2622a]">
                     <span>⚡</span>
-                    Ethical Automation Philosophy
+                    Responsible Intelligence
                   </div>
                   <h3
                     className="mt-4 text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-tight"
                     style={manrope}
                   >
-                    Automated Insights. Human Decisions.
+                    Smart Insights. Human Decisions.
                   </h3>
                   <p className="mt-4 text-xs sm:text-sm leading-relaxed text-slate-300 max-w-xl">
-                    Automation helps you process information faster, but you remain in full control of the hiring decision. These tools are engineered to empower recruiters and candidates—not automatically make hiring verdicts for them.
+                    Our intelligence engine helps you process information faster, but you remain in full control of the hiring decision. These tools are designed to empower recruiters and candidates — not to make hiring decisions on their own.
                   </p>
                 </div>
 
@@ -186,7 +202,7 @@ export default function CandidatesSection() {
                     </div>
                     <div>
                       <p className="text-[10px] font-bold uppercase tracking-wider text-slate-400">Processing</p>
-                      <p className="text-sm font-bold text-white">Automated Precision</p>
+                      <p className="text-sm font-bold text-white">Smart Precision</p>
                     </div>
                   </div>
 
