@@ -27,7 +27,7 @@ export default function Footer() {
               <p>© {`${new Date().getFullYear()}`} Pincef TalentBridge. Powered by Intelligent Automation.</p>
               <p>
                 Precision in Recruitment. Building the future of talent
-                acquisition with ethical automation.
+                acquisition with responsible intelligence.
               </p>
             </div>
           </div>
@@ -40,7 +40,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5">
               <li>
                 <Link
-                  href="/about"
+                  href="/#home"
                   className="text-xs sm:text-sm text-gray-500 transition hover:text-[#f2622a]"
                 >
                   About Us
@@ -90,31 +90,11 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5">
               <li>
                 <Link
-                  href="/help"
+                  href="mailto:customerservice@pincef.com"
                   className="text-xs sm:text-sm text-gray-500 transition hover:text-[#f2622a]"
                 >
                   Help Center
                 </Link>
-              </li>
-              <li>
-                <a
-                  href="https://linkedin.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-xs sm:text-sm text-gray-500 transition hover:text-[#f2622a]"
-                >
-                  LinkedIn
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://twitter.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-xs sm:text-sm text-gray-500 transition hover:text-[#f2622a]"
-                >
-                  Twitter
-                </a>
               </li>
             </ul>
           </div>
