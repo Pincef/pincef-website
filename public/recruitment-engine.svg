@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Recruitment engine matching diagram</title>
+  <desc id="desc">Candidate profile nodes connected to a central recruitment engine with example match scores.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071126"/><stop offset="1" stop-color="#171b3d"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#fd7122" stop-opacity=".28"/><stop offset="1" stop-color="#fd7122" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.6"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="1280" height="720" rx="28" fill="url(#bg)"/>
+  <circle cx="640" cy="360" r="310" fill="url(#glow)"/>
+  <g stroke="#fd7122" stroke-opacity=".42" stroke-width="2" fill="none">
+    <path d="M640 360 302 174M640 360 302 546M640 360 978 174M640 360 978 546"/>
+    <circle cx="640" cy="360" r="172" stroke-dasharray="4 12"/><circle cx="640" cy="360" r="260" stroke-opacity=".16"/>
+  </g>
+  <g fill="#fd7122" opacity=".75"><circle cx="302" cy="174" r="6"/><circle cx="302" cy="546" r="6"/><circle cx="978" cy="174" r="6"/><circle cx="978" cy="546" r="6"/></g>
+  <circle cx="640" cy="360" r="118" fill="#090f24" filter="url(#shadow)"/>
+  <circle cx="640" cy="360" r="102" fill="#101936" stroke="#fd7122" stroke-width="3"/>
+  <circle cx="640" cy="360" r="84" fill="none" stroke="#fd7122" stroke-opacity=".35"/>
+  <path d="M609 350c0-17 14-31 31-31s31 14 31 31-14 31-31 31-31-14-31-31Zm-16 54c8-16 25-25 47-25s39 9 47 25" fill="none" stroke="#fd9a62" stroke-width="5" stroke-linecap="round"/>
+  <text x="640" y="442" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="18" font-weight="700" letter-spacing="2">RECRUITMENT ENGINE</text>
+  <g font-family="system-ui,sans-serif">
+    <g><rect x="90" y="116" width="336" height="116" rx="18" fill="#111a34" stroke="#ffffff" stroke-opacity=".18"/><circle cx="148" cy="174" r="29" fill="#342369"/><path d="M135 183c3-9 9-13 13-13s10 4 13 13m-13-20a8 8 0 1 0 0-16 8 8 0 0 0 0 16" fill="none" stroke="#fff" stroke-width="3"/><text x="195" y="164" fill="#fff" font-size="19" font-weight="700">Candidate Profile</text><text x="195" y="194" fill="#a0a4b8" font-size="15">Skills · Experience · Education</text></g>
+    <g><rect x="90" y="488" width="336" height="116" rx="18" fill="#111a34" stroke="#ffffff" stroke-opacity=".18"/><circle cx="148" cy="546" r="29" fill="#342369"/><path d="M135 555c3-9 9-13 13-13s10 4 13 13m-13-20a8 8 0 1 0 0-16 8 8 0 0 0 0 16" fill="none" stroke="#fff" stroke-width="3"/><text x="195" y="536" fill="#fff" font-size="19" font-weight="700">Candidate Profile</text><text x="195" y="566" fill="#a0a4b8" font-size="15">Skills · Experience · Education</text></g>
+    <g><rect x="854" y="116" width="336" height="116" rx="18" fill="#111a34" stroke="#ffffff" stroke-opacity=".18"/><circle cx="912" cy="174" r="29" fill="#342369"/><path d="M899 183c3-9 9-13 13-13s10 4 13 13m-13-20a8 8 0 1 0 0-16 8 8 0 0 0 0 16" fill="none" stroke="#fff" stroke-width="3"/><text x="959" y="164" fill="#fff" font-size="19" font-weight="700">Role Match</text><text x="959" y="198" fill="#fd9a62" font-size="25" font-weight="800">98% <tspan fill="#a0a4b8" font-size="13" font-weight="500">EXAMPLE SCORE</tspan></text></g>
+    <g><rect x="854" y="488" width="336" height="116" rx="18" fill="#111a34" stroke="#ffffff" stroke-opacity=".18"/><circle cx="912" cy="546" r="29" fill="#342369"/><path d="M899 555c3-9 9-13 13-13s10 4 13 13m-13-20a8 8 0 1 0 0-16 8 8 0 0 0 0 16" fill="none" stroke="#fff" stroke-width="3"/><text x="959" y="536" fill="#fff" font-size="19" font-weight="700">Role Match</text><text x="959" y="570" fill="#fd9a62" font-size="25" font-weight="800">95% <tspan fill="#a0a4b8" font-size="13" font-weight="500">EXAMPLE SCORE</tspan></text></g>
+  </g>
+</svg>
