@@ -90,7 +90,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5">
               <li>
                 <Link
-                  href="mailto:customerservice2@pinceftalentbridge.com"
+                  href="mailto:customerservice@pinceftalentbridge.com"
                   className="text-xs sm:text-sm text-gray-500 transition hover:text-[#f2622a]"
                 >
                   Help Center
