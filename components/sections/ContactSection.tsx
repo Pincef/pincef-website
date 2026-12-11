@@ -1,6 +1,6 @@
 import React from 'react';
 
-const CONTACT_EMAIL = 'customerservice2@pinceftalentbridge.com';
+const CONTACT_EMAIL = 'customerservice@pinceftalentbridge.com';
 
 export default function ContactSection() {
   return (
