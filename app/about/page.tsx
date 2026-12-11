@@ -8,7 +8,7 @@ import { ROLE_SELECTION_URL } from '../../lib/routes';
 export const metadata: Metadata = {
   title: 'About Us | Pincef TalentBridge',
   description:
-    'Meet Pincef TalentBridge: an AI-powered recruitment platform built to make hiring simpler, faster, and more human.',
+    'Meet Pincef TalentBridge: an intelligent recruitment platform built to make hiring simpler, faster, and more human.',
 };
 
 const values = [
@@ -64,39 +64,51 @@ export default function AboutPage() {
     <div className="flex min-h-screen flex-col bg-white text-[#14141f]">
       <Header />
       <main className="flex-1">
-        <section className="relative overflow-hidden bg-grid-light bg-[#f8f9fd] px-4 pb-16 pt-16 text-center sm:px-6 sm:pb-24 sm:pt-24 lg:px-8">
-          <div className="mx-auto max-w-5xl">
-            <p className="text-xs font-bold uppercase tracking-widest text-[#fd7122]">
-              About Pincef TalentBridge
-            </p>
-            <h1
-              className="mx-auto mt-4 max-w-4xl text-4xl font-extrabold leading-tight tracking-tight text-gray-950 sm:text-5xl lg:text-6xl"
-              style={{ fontFamily: 'var(--font-manrope)' }}
-            >
-              Smarter Recruitment. Better Workflows. <span className="text-[#fd7122]">Human-led Hiring.</span>
-            </h1>
-            <p className="mx-auto mt-6 max-w-3xl text-base leading-7 text-[#4b4f60] sm:text-lg">
-              We are an AI-powered recruitment platform designed to make hiring simpler, faster,
-              and more effective. We bring practical recruitment workflows together so teams can
-              spend less time on repetitive tasks and more time making thoughtful decisions.
-            </p>
-            <div className="mt-8 flex flex-wrap justify-center gap-4">
-              <Link href={ROLE_SELECTION_URL} className="rounded-lg bg-[#fd7122] px-6 py-3 text-sm font-semibold text-white hover:bg-[#e65e12]">
-                Get Started
-              </Link>
-              <Link href="/#contact" className="rounded-lg border border-[#77767f] bg-transparent px-6 py-3 text-sm font-semibold text-gray-900 hover:bg-white">
-                Talk to Our Team
-              </Link>
+        <section className="relative overflow-hidden bg-grid-light bg-[#f8f9fd] px-4 py-14 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+          <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[1fr_.95fr]">
+            <div className="about-reveal">
+              <p className="inline-flex items-center gap-2 rounded-full border border-orange-200 bg-orange-50 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-[#fd7122]">
+                <span className="h-2 w-2 rounded-full bg-[#fd7122]" aria-hidden="true" />
+                Who we are
+              </p>
+              <h1
+                className="mt-6 max-w-2xl text-4xl font-extrabold leading-tight tracking-tight text-gray-950 sm:text-5xl lg:text-6xl"
+                style={{ fontFamily: 'var(--font-manrope)' }}
+              >
+                Great hiring starts with <span className="text-[#fd7122]">people.</span>
+              </h1>
+              <p className="mt-6 max-w-xl text-base leading-7 text-[#4b4f60] sm:text-lg">
+                Pincef TalentBridge brings employers and exceptional talent together with practical recruitment technology. We make the process clearer and easier to manage, while keeping people at the centre of every hiring decision.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-4">
+                <Link href={ROLE_SELECTION_URL} className="rounded-lg bg-[#fd7122] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#e65e12]">
+                  Get Started
+                </Link>
+                <Link href="/#contact" className="rounded-lg border border-[#77767f] bg-transparent px-6 py-3 text-sm font-semibold text-gray-900 transition hover:bg-white">
+                  Talk to Our Team
+                </Link>
+              </div>
+              <p className="mt-10 border-l-2 border-[#fd7122] pl-4 text-sm font-medium leading-6 text-gray-600">
+                Technology can make recruitment more efficient. People make it meaningful.
+              </p>
             </div>
-            <div className="relative mx-auto mt-12 max-w-5xl overflow-hidden rounded-xl shadow-xl">
-              <Image
-                src="/recruiters1.png"
-                alt="Recruitment team reviewing candidate information together"
-                width={590}
-                height={590}
-                className="aspect-[16/9] w-full object-cover"
-                priority
-              />
+            <div className="about-reveal about-reveal-late relative mx-auto w-full max-w-xl lg:justify-self-end">
+              <div className="absolute -right-3 -top-3 h-24 w-24 rounded-full bg-[#fd7122] sm:-right-5 sm:-top-5" aria-hidden="true" />
+              <div className="absolute -bottom-4 -left-4 h-28 w-28 rounded-full border-[14px] border-[#f7b924] sm:-bottom-6 sm:-left-6" aria-hidden="true" />
+              <div className="relative overflow-hidden rounded-2xl border border-white bg-white p-2 shadow-xl">
+                <Image
+                  src="/recruiters1.png"
+                  alt="Recruitment team reviewing candidate information together"
+                  width={590}
+                  height={590}
+                  className="aspect-[1.08/1] w-full rounded-xl object-cover"
+                  priority
+                />
+              </div>
+              <div className="absolute -bottom-5 right-4 rounded-xl border border-gray-100 bg-white px-5 py-3 shadow-lg sm:right-8">
+                <p className="text-xs font-semibold uppercase tracking-wider text-[#fd7122]">People first</p>
+                <p className="mt-1 text-sm font-bold text-[#14183d]">Human judgment, always.</p>
+              </div>
             </div>
           </div>
         </section>
@@ -135,7 +147,7 @@ export default function AboutPage() {
                 We believe recruitment technology should help organizations make better use of their time and resources while creating a clearer, more consistent experience for candidates.
               </p>
               <p className="mt-4 leading-7 text-[#4b4f60]">
-                AI is a support tool, not a replacement for human judgment. Hiring decisions should remain accountable, thoughtful, and informed by relevant evidence.
+                Intelligent technology is a support tool, not a replacement for human judgment. Hiring decisions should remain accountable, thoughtful, and informed by relevant evidence.
               </p>
             </div>
             <ul className="grid gap-3 sm:grid-cols-2">
