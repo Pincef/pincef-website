@@ -94,22 +94,23 @@ export default function FeaturesSection() {
 
 const ROADMAP = [
   {
-    title: 'Smart Interview Questions',
-    body: 'Generate role-specific interview questions based on job requirements and candidate profiles.',
-    badge: 'In Development',
-    badgeClass: 'bg-emerald-50 border-emerald-200 text-emerald-700',
-    footer: 'Planned',
+    title: 'Team Invites',
+    body: 'Invite teammates to collaborate on open roles, review candidate profiles, and keep hiring activity coordinated in one place.',
+    badge: 'Planned',
+    badgeClass: 'bg-blue-50 border-blue-200 text-blue-700',
+    footer: 'Recruiter collaboration',
     icon: (
       <>
-        <circle cx="12" cy="12" r="10" />
-        <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
-        <line x1="12" y1="17" x2="12.01" y2="17" />
+        <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+        <circle cx="10" cy="7" r="4" />
+        <path d="M20 8v6m3-3h-6" />
       </>
     ),
     footIcon: (
       <>
-        <circle cx="12" cy="12" r="10" />
-        <polyline points="12 6 12 12 16 14" />
+        <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+        <circle cx="10" cy="7" r="4" />
+        <path d="M20 8v6m3-3h-6" />
       </>
     ),
   },
