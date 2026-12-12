@@ -156,14 +156,14 @@ export default function RecruitersSection() {
                   </div>
                   <h4 className={H3} style={manrope}>Interview Scheduling</h4>
                   <p className={P}>
-                    Automatically coordinate and book interviews between candidates and recruiters, send invitations by email, and add events to calendars.
+                    Coordinate and book interviews through the in-app interview platform, send invitations by email, then sync interview details with Google Calendar, Outlook, or Zoom.
                   </p>
                 </div>
                 <div className="mt-6 flex items-center gap-2 rounded-lg bg-emerald-50 px-3.5 py-2.5 text-xs text-emerald-800 border border-emerald-100">
                   <svg className="h-4 w-4 shrink-0 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <polyline points="20 6 9 17 4 12" />
                   </svg>
-                  <span>Google Calendar, Outlook &amp; Zoom integrations synced automatically</span>
+                  <span>In-app interview platform, then Google Calendar, Outlook &amp; Zoom sync</span>
                 </div>
               </div>
 
