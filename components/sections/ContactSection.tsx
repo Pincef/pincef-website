@@ -1,6 +1,7 @@
 import React from 'react';
 
 const CONTACT_EMAIL = 'customerservice@pinceftalentbridge.com';
+const WHATSAPP_NUMBER = '2347033466787';
 
 export default function ContactSection() {
   return (
@@ -22,6 +23,16 @@ export default function ContactSection() {
           >
             {CONTACT_EMAIL}
           </a>
+          <div>
+            <a
+              href={`https://wa.me/${WHATSAPP_NUMBER}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-4 inline-block rounded-lg bg-[#25D366] px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#1fb957] active:scale-[0.98]"
+            >
+              Chat with us on WhatsApp
+            </a>
+          </div>
         </div>
       </section>
     </div>
